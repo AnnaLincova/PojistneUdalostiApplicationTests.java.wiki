@@ -1,23 +1,21 @@
 Welcome to the PojistneUdalostiApplicationTests.java wiki!
 Aplikace obsahuje kompletní správu (CRUD) pojištěných (např. "Jan Novák") a jejich pojištění (např. "pojištění bytu"):
 			
-Vytvoření pojištěného
+Vytvoření pojištěného a smlouvy pojištění
 		
-Vytvoření pojištění
+Zobrazení detailu pojištěného včetně jeho smlouvy pojištění
 		
-Zobrazení detailu pojištěného včetně jeho pojištění
-		
-Zobrazení detailu pojištění
+Zobrazení detailu smlouvy pojištění
 		
 Zobrazení seznamu pojištěných
 		
-Odstranění pojištěného včetně všech jeho pojištění
+Odstranění pojištěného včetně všech jeho smluv pojištění
 		
-Odstranění pojištění
+Odstranění smlouvy pojištění
 		
 Editace pojištěného
 		
-Editace pojištění pojištěného
+Editace smlouvy pojištěného
 	
 	
 	
